@@ -1,5 +1,6 @@
 console.log("login.js loaded");
-const API_URL = "http://localhost:5000/api/auth/login";
+const API_URL =
+  "https://mini-social-media-app-3zb3.onrender.com/api/auth/login";
 
 const loginForm = document.getElementById("loginForm");
 const message = document.getElementById("message");

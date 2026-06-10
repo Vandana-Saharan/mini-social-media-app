@@ -14,8 +14,10 @@ if (!token) {
   window.location.href = "./login.html";
 }
 
-const POSTS_API = "http://localhost:5000/api/posts";
-const COMMENTS_API = "http://localhost:5000/api/comments";
+const POSTS_API =
+  "https://mini-social-media-app-3zb3.onrender.com/api/posts";
+const COMMENTS_API =
+  "https://mini-social-media-app-3zb3.onrender.com/api/comments";
 
 const logoutButton = document.getElementById("logoutButton");
 const postsContainer = document.getElementById("postsContainer");

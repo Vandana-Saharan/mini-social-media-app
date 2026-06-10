@@ -7,7 +7,8 @@ if (!token) {
 
 const currentUser = storedUser ? JSON.parse(storedUser) : null;
 
-const USERS_API = "http://localhost:5000/api/users";
+const USERS_API =
+  "https://mini-social-media-app-3zb3.onrender.com/api/users";
 
 const usersContainer = document.getElementById("usersContainer");
 const logoutButton = document.getElementById("logoutButton");

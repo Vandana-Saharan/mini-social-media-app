@@ -10,8 +10,10 @@ if (!token) {
   window.location.href = "./login.html";
 }
 
-const USERS_API = "http://localhost:5000/api/users";
-const POSTS_API = "http://localhost:5000/api/posts";
+const USERS_API =
+  "https://mini-social-media-app-3zb3.onrender.com/api/users";
+const POSTS_API =
+  "https://mini-social-media-app-3zb3.onrender.com/api/posts";
 
 const profileSection = document.getElementById("profileSection");
 const myPostsContainer = document.getElementById("myPostsContainer");
