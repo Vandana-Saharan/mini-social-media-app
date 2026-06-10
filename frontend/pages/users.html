@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Users | Mini Social Media</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Users</h1>
+
+    <nav>
+      <a href="./feed.html">Feed</a>
+      <a href="./users.html">Users</a>
+      <a href="./profile.html">My Profile</a>
+      <button id="logoutButton" type="button">Logout</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-intro">
+      <div>
+        <h2>Discover Users</h2>
+        <p>Browse profiles, check bios, and follow people you want to keep up with.</p>
+      </div>
+    </div>
+
+    <section>
+      <h2>Discover Users</h2>
+      <p class="section-subtitle">Community members you can connect with right now.</p>
+
+      <div id="usersContainer">
+        <p>Loading users...</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/users.js"></script>
+</body>
+</html>

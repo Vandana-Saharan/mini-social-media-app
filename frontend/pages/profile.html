@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile | Mini Social Media</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>My Profile</h1>
+
+    <nav>
+      <a href="./feed.html">Feed</a>
+      <a href="./users.html">Users</a>
+      <a href="./profile.html">My Profile</a>
+      <button id="logoutButton" type="button">Logout</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-intro">
+      <div>
+        <h2>Profile Overview</h2>
+        <p>Manage your public details, keep your bio current, and review the posts tied to your account.</p>
+      </div>
+    </div>
+
+    <section id="profileSection">
+      <p>Loading profile...</p>
+    </section>
+
+    <section>
+      <h2>Edit Profile</h2>
+      <p class="section-subtitle">Update how people see you across the app.</p>
+
+      <form id="editProfileForm">
+        <div class="form-group">
+          <label for="editName">Name</label>
+          <input type="text" id="editName" required />
+        </div>
+
+        <div class="form-group">
+          <label for="editBio">Bio</label>
+          <textarea id="editBio" maxlength="200"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="editProfileImage">Profile Image URL</label>
+          <input type="url" id="editProfileImage" />
+        </div>
+
+        <button type="submit">Update Profile</button>
+      </form>
+
+      <p id="profileMessage"></p>
+    </section>
+
+    <section>
+      <h2>My Posts</h2>
+      <p class="section-subtitle">Everything you have shared so far.</p>
+      <div id="myPostsContainer">
+        <p>Loading posts...</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/profile.js"></script>
+</body>
+</html>
