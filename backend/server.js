@@ -18,6 +18,13 @@ app.use("/api/users", userRoutes);
 app.use("/api/posts", postRoutes);
 app.use("/api/comments", commentRoutes);
 
+app.get("/", (req, res) => {
+  res.json({
+    success: true,
+    message: "Mini Social Media API is running",
+  });
+});
+
 app.use((req, res) => {
   res.status(404).json({
     success: false,
@@ -25,12 +32,7 @@ app.use((req, res) => {
   });
 });
 
-app.get("/", (req, res) => {
-  res.json({
-    success: true,
-    message: "Mini Social Media API is running",
-  });
-});
+
 
 const PORT = process.env.PORT || 5000;
 
